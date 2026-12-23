@@ -6,7 +6,11 @@ An AI-assisted operations desk for executive assistants. Plan the day, log calls
 
 **[Download for Mac](https://github.com/branbart99-stack/relay-desk/releases/latest/download/Relay-Desk-mac.dmg)** · **[Try it in your browser](https://claude.ai/artifact/67DQ5rBMsU9MspHtcQDyBB)**
 
-Free · macOS 12 or later · Apple Silicon and Intel
+Free · version 1.2 · macOS 12 or later · Apple Silicon and Intel
+
+On a phone or Windows PC? [The browser demo](https://claude.ai/artifact/67DQ5rBMsU9MspHtcQDyBB) works there too, including the guided tour.
+
+More about Relay Desk: [relay-desk-omega.vercel.app](https://relay-desk-omega.vercel.app)
 
 ## Installing on a Mac
 
